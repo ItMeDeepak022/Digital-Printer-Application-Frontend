@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" fill="none">
+  <title>Printer Sticker Hub</title>
+  <g transform="translate(24 24)">
+    <!-- Printer body -->
+    <path d="M42 26V14C42 6 49 0 57 0H166C174 0 181 6 181 14V26" stroke="#26343B" stroke-width="12" stroke-linecap="round"/>
+    <rect x="0" y="28" width="220" height="112" rx="27" fill="#26343B"/>
+    <circle cx="145" cy="52" r="8" fill="#27C980"/>
+    <circle cx="169" cy="52" r="8" fill="#FF9B28"/>
+    <circle cx="193" cy="52" r="8" fill="#FF6A1A"/>
+    <path d="M29 91H190" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+    <!-- sticker sheet -->
+    <path d="M48 101H177L166 151H37L48 101Z" fill="#27C980" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M145 101H177L166 121H145V101Z" fill="#D9FFF0"/>
+    <path d="M166 121L177 101V151H166V121Z" fill="#139C62"/>
+  </g>
+  <path d="M268 42V178" stroke="#D5D9DC" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" letter-spacing="-1">
+    <text x="298" y="122" font-size="64" fill="#26343B">Printer</text>
+    <text x="526" y="122" font-size="64" fill="#27C980">Sticker</text>
+    <rect x="768" y="59" width="164" height="76" rx="20" fill="#FF7A1B"/>
+    <text x="794" y="120" font-size="56" fill="#FFFFFF">Hub</text>
+  </g>
+</svg>
