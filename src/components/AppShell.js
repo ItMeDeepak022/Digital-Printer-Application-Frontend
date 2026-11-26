@@ -22,7 +22,7 @@ export default function AppShell({ children }) {
       <main className="flex-1">{children}</main>
       <footer className="bg-obsidian text-stone-200 border-t border-white/10 mt-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-white/10">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-0">
             <div className="md:col-span-6 space-y-3">
               <Link href="/" className="inline-block rounded-xl bg-stone-50 px-3 py-1.5">
                 <img src="/log.svg" alt="Printer Sticker Hub" className="h-8 w-auto object-contain" />
@@ -56,11 +56,6 @@ export default function AppShell({ children }) {
                 <div>• Xero Accounting Ready</div>
               </div>
             </div>
-          </div>
-
-          <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[11px] text-stone-300/60">
-            <span>© 2026 DIGITAL HEROES • WEB-TO-PRINT PRD LEVEL 2</span>
-            <span>BOUTIQUE INDUSTRIAL • EDITION 2026</span>
           </div>
         </div>
       </footer>
